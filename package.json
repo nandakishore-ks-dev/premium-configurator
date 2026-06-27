@@ -13,6 +13,6 @@
   },
   "dependencies": {
     "postprocessing": "^6.39.1",
-    "three": "^0.185.0"
+    "three": "^0.184.0"
   }
 }
