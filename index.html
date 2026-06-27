@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Premium 3D Configurator</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <canvas id="webgl-canvas"></canvas>
+
+    <div class="ui-container">
+      <div class="glass-panel">
+        <h1>Quantum Core <span>v2.0</span></h1>
+        <p>Configure the core's energy state and output.</p>
+        
+        <div class="config-section">
+          <h3>Energy State (Color)</h3>
+          <div class="color-picker">
+            <button class="color-btn" data-color="#ff2a6d" style="background: #ff2a6d;"></button>
+            <button class="color-btn" data-color="#05d9e8" style="background: #05d9e8;"></button>
+            <button class="color-btn" data-color="#d1f7ff" style="background: #d1f7ff;"></button>
+            <button class="color-btn" data-color="#ffb800" style="background: #ffb800;"></button>
+          </div>
+        </div>
+
+        <div class="config-section">
+          <h3>Material Finish</h3>
+          <div class="material-picker">
+            <button class="mat-btn active" id="mat-glass">Quantum Glass</button>
+            <button class="mat-btn" id="mat-metal">Brushed Metal</button>
+          </div>
+        </div>
+
+        <button class="checkout-btn">Initialize Sequence - $10,000</button>
+      </div>
+    </div>
+
+    <script type="module" src="./main.js"></script>
+
+    <div id="success-modal" class="modal-hidden">
+  <div class="modal-content">
+    <h2>Sequence Initialized</h2>
+    <p>Your custom Quantum Core configuration has been sent to production.</p>
+    <button onclick="location.reload()" class="reset-btn">Configure Another</button>
+  </div>
+</div>
+  </body>
+</html>
